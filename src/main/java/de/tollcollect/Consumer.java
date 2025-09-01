@@ -2,6 +2,7 @@ package de.tollcollect;
 
 import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
 
+import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;
 import jakarta.ws.rs.QueryParam;
@@ -22,6 +23,7 @@ import java.util.Set;
  * }
  * }
  */
+@ApplicationScoped
 @RegisterRestClient(baseUri = "https://stage.code.quarkus.io/api")
 public interface Consumer {
 
