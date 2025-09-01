@@ -11,7 +11,7 @@ public interface Consumer {
 
     @GET
     @Path("/hello")
-    Demo get();
+    Demo sendRequestToQuarkusProvider();
 
     class Demo {
         public String message;

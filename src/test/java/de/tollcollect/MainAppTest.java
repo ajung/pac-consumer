@@ -21,7 +21,7 @@ class MainAppTest {
         var demo = new Consumer.Demo();
         demo.message = "Hello from Quarkus REST";
         demo.status = "success";
-        Mockito.when(consumer.get())
+        Mockito.when(consumer.sendRequestToQuarkusProvider())
                 .thenReturn(demo);
 
         given()

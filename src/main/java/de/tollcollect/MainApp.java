@@ -18,6 +18,6 @@ public class MainApp {
     @GET
     @Produces(MediaType.APPLICATION_JSON)
     public Consumer.Demo get() {
-        return consumer.get();
+        return consumer.sendRequestToQuarkusProvider();
     }
 }
