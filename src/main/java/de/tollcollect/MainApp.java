@@ -7,7 +7,6 @@ import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
 import org.eclipse.microprofile.rest.client.inject.RestClient;
 
-import java.util.Set;
 
 @Path("/run")
 public class MainApp {
@@ -18,7 +17,7 @@ public class MainApp {
 
     @GET
     @Produces(MediaType.APPLICATION_JSON)
-    public Set<Consumer.Extension> hello() {
-        return consumer.getExtensionsById("io.quarkus:quarkus-hibernate-validator");
+    public Consumer.Demo get() {
+        return consumer.get();
     }
 }
