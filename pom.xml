@@ -153,6 +153,11 @@
                     <systemPropertyVariables>
                         <maven.wagon.http.ssl.insecure>true</maven.wagon.http.ssl.insecure>
                         <maven.wagon.http.ssl.allowall>true</maven.wagon.http.ssl.allowall>
+                        <maven.wagon.http.ssl.ignore.validity.dates>true</maven.wagon.http.ssl.ignore.validity.dates>
+                        <javax.net.ssl.trustStore></javax.net.ssl.trustStore>
+                        <javax.net.ssl.trustStorePassword></javax.net.ssl.trustStorePassword>
+                        <com.sun.net.ssl.checkRevocation>false</com.sun.net.ssl.checkRevocation>
+                        <trust_all_cert>true</trust_all_cert>
                     </systemPropertyVariables>
                 </configuration>
 
