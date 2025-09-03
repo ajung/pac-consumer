@@ -16,7 +16,7 @@
         <quarkus.platform.version>3.25.4</quarkus.platform.version>
         <skipITs>true</skipITs>
         <surefire-plugin.version>3.5.3</surefire-plugin.version>
-        <pact.broker.url>http://pact-baseimage-dt-zd-mpsbetrieb.apps.dt.ocp.tc.corp/</pact.broker.url>
+        <pact.broker.url>http://http.pact-baseimage-dt-zd-mpsbetrieb.apps.dt.ocp.tc.corp/</pact.broker.url>
         <pact.consumer.version>${project.version}</pact.consumer.version>
     </properties>
 
