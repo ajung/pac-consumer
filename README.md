@@ -8,7 +8,16 @@ Aufgabe ist es einen Pact Test zu implementieren, der den externen Service simul
 
 https://docs.quarkiverse.io/quarkus-pact/dev/consumer-index.html
 
+## Setup prüfen
+
+Bevor du loslegst, stelle sicher, dass du die folgenden Voraussetzungen erfüllst:
+- Java 17 oder höher ist installiert.
+- Maven ist installiert.
+- Du hast Zugriff auf den [Pact Broker](https://pact-baseimage-dt-zd-mpsbetrieb.apps.dt.ocp.tc.corp/).
+
 ## Entwicklung
+
+Prüfe ob die Anwendung im Entwicklungsmodus läuft:
 
 ```shell script
 ./mvnw quarkus:dev
@@ -26,27 +35,7 @@ mvn test
 
 Um die generierten Pact-Verträge zum konfigurierten Pact-Broker zu veröffentlichen, verwenden Sie folgenden Befehl:
 
-### Windows PowerShell:
-```powershell
-$env:MAVEN_OPTS="-Djavax.net.ssl.trustStore=NUL -Djavax.net.ssl.trustStoreType=Windows-ROOT -Djavax.net.ssl.keyStoreType=Windows-MY -Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall=true -Dtrust_all_cert=true"; mvn pact:publish
+
+```shell script
+ pact:publish
 ```
-
-### Windows CMD:
-```cmd
-set MAVEN_OPTS=-Djavax.net.ssl.trustStore=NUL -Djavax.net.ssl.trustStoreType=Windows-ROOT -Djavax.net.ssl.keyStoreType=Windows-MY -Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall=true -Dtrust_all_cert=true
-mvn pact:publish
-```
-
-### Linux/macOS:
-```bash
-export MAVEN_OPTS="-Djavax.net.ssl.trustStore=/dev/null -Dmaven.wagon.http.ssl.insecure=true -Dmaven.wagon.http.ssl.allowall=true -Dtrust_all_cert=true"
-mvn pact:publish
-```
-
-## Konfiguration
-
-- **Consumer Name**: playground-consumer-quarkus
-- **Provider Name**: playground-provider-quarkus  
-- **Pact Broker URL**: https://pact-baseimage-dt-zd-mpsbetrieb.apps.dt.ocp.tc.corp/
-
-Die MAVEN_OPTS sind notwendig, um SSL-Zertifikatsprobleme beim Veröffentlichen zum Pact-Broker zu umgehen.
